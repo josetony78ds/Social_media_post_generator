@@ -1,3 +1,4 @@
-GEMINI_API_KEY = "AIzaSyCv8b_7ScoL9ruhAqB_TRwC_fTN-KeL0Dc"
+GEMINI_API_KEY = "Enter your api key here"
 
 OPEN_AI_API_KEY = ''
+
